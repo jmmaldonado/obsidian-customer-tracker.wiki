@@ -14,6 +14,9 @@ Super easy to see what anybody told you for every update
 
 # Context menu to see initiative updates
 This launches the side panel with every update for the selected initiative no matter where they are. In the screenshot you can see updates both from Anna and Bryan even though they were written in their own files
-
 ![image](https://user-images.githubusercontent.com/4730927/232865122-8d0f1322-2e9c-4a7b-a0f8-5193d30a8018.png)
+
+# Settings
+![image](https://user-images.githubusercontent.com/4730927/232867070-8715cc0f-e733-4db4-b701-c00352bac299.png)
+
 
