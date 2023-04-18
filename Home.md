@@ -25,7 +25,8 @@ I know the way everyone takes notes is very personal and my method may not suit 
 - For the Journal Base Folder, you can use the existing one if you are using Daily Notes plugin, otherwise you can create a new one for your own notes
 
 ## Configuration
-The default advanced settings determine the structure our customer and people notes must have in order to detect the initiatives and their updates. The following instructions will use the default RegEx, but you can change them to your liking
+The default advanced settings determine the structure our customer and people notes must have in order to detect the initiatives and their updates. The following instructions will use the default RegEx, but you can change them to your liking.
+You can find here some [file structure samples](https://github.com/jmmaldonado/obsidian-customer-tracker/wiki/Sample-file-structure) in the Wiki page
 - Create a note for every customer / project you want to manage and add the initiatives starting with `## ` followed by the initiative name
     - You can add more information to the initiative, like a small summary if you want
     - Also some additional metadata like `status::` followed by whatever you want to say about it (lost / won / abandoned / ...)
