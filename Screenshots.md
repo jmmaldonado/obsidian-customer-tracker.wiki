@@ -19,4 +19,10 @@ This launches the side panel with every update for the selected initiative no ma
 # Settings
 ![image](https://user-images.githubusercontent.com/4730927/232867070-8715cc0f-e733-4db4-b701-c00352bac299.png)
 
+# Command Palette
+![image](https://user-images.githubusercontent.com/4730927/232867900-98bd098e-3bd4-426f-96b0-bea524f6d7e1.png)
+
+# Adding new updates to existing initiatives
+
+
 
